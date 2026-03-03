@@ -1,0 +1,755 @@
+attempt,proxy,success,score,token,error
+1,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+2,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+3,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+4,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+5,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+6,45.38.107.97,True,0.1,,
+7,107.172.163.27,True,0.1,,
+8,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+9,45.38.107.97,True,0.1,,
+10,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+11,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+12,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+13,45.38.107.97,True,0.1,,
+14,45.38.107.97,True,0.1,,
+15,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+16,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+17,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+18,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+19,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+20,107.172.163.27,True,0.1,,
+21,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+22,107.172.163.27,True,0.1,,
+23,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+24,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+25,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+26,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+27,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+28,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+29,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+30,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+31,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+32,64.137.96.74,True,0.1,,
+33,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+34,45.38.107.97,True,0.1,,
+35,45.38.107.97,True,0.1,,
+36,64.137.96.74,True,0.1,,
+37,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+38,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+39,64.137.96.74,True,0.1,,
+40,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+41,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+42,107.172.163.27,True,0.1,,
+43,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+44,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+45,64.137.96.74,True,0.1,,
+46,45.38.107.97,True,0.1,,
+47,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+48,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+49,45.38.107.97,True,0.1,,
+50,107.172.163.27,True,0.1,,
+51,45.38.107.97,True,0.1,,
+52,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+53,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+54,107.172.163.27,True,0.1,,
+55,45.38.107.97,True,0.1,,
+56,107.172.163.27,True,0.1,,
+57,45.38.107.97,True,0.1,,
+58,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+59,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+60,107.172.163.27,True,0.1,,
+61,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+62,107.172.163.27,True,0.1,,
+63,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+64,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+65,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+66,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+67,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+68,64.137.96.74,True,0.1,,
+69,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+70,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+71,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+72,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+73,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+74,107.172.163.27,True,0.1,,
+75,45.38.107.97,True,0.1,,
+76,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+77,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+78,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+79,107.172.163.27,True,0.1,,
+80,45.38.107.97,True,0.1,,
+81,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+82,107.172.163.27,True,0.1,,
+83,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+84,45.38.107.97,True,0.1,,
+85,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+86,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+87,107.172.163.27,True,0.1,,
+88,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+89,45.38.107.97,True,0.1,,
+90,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+91,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+92,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+93,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+94,23.95.150.145,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+95,45.38.107.97,True,0.1,,
+96,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+97,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+98,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+99,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+100,64.137.96.74,True,0.1,,
+101,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+102,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+103,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+104,45.38.107.97,True,0.1,,
+105,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+106,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+107,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+108,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+109,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+110,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+111,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+112,45.38.107.97,True,0.1,,
+113,107.172.163.27,True,0.1,,
+114,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+115,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+116,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+117,45.38.107.97,True,0.1,,
+118,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+119,107.172.163.27,True,0.1,,
+120,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+121,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+122,216.10.27.159,False,,,"Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+123,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+124,107.172.163.27,True,0.1,,
+125,142.111.67.146,False,,,"Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+126,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+127,64.137.96.74,True,0.1,,
+128,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+129,142.111.67.146,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+130,64.137.96.74,True,0.1,,
+131,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+132,107.172.163.27,True,0.1,,
+133,64.137.96.74,True,0.1,,
+134,64.137.96.74,True,0.1,,
+135,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+136,64.137.96.74,True,0.1,,
+137,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+138,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+139,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+140,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+141,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+142,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+143,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+144,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+145,45.38.107.97,True,0.1,,
+146,198.23.239.134,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+147,107.172.163.27,True,0.1,,
+148,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+149,45.38.107.97,True,0.1,,
+150,64.137.96.74,True,0.1,,
+151,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+152,64.137.96.74,True,0.1,,
+153,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+154,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+155,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+156,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+157,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+158,107.172.163.27,True,0.1,,
+159,64.137.96.74,True,0.1,,
+160,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+161,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+162,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+163,64.137.96.74,True,0.1,,
+164,107.172.163.27,True,0.1,,
+165,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+166,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+167,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+168,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+169,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+170,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+171,23.95.150.145,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+172,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+173,45.38.107.97,True,0.1,,
+174,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+175,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+176,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+177,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+178,107.172.163.27,True,0.1,,
+179,107.172.163.27,True,0.1,,
+180,64.137.96.74,True,0.1,,
+181,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+182,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+183,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+184,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+185,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+186,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+187,45.38.107.97,True,0.1,,
+188,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+189,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+190,64.137.96.74,True,0.1,,
+191,45.38.107.97,True,0.1,,
+192,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+193,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+194,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+195,64.137.96.74,True,0.1,,
+196,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+197,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+198,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+199,45.38.107.97,True,0.1,,
+200,107.172.163.27,True,0.1,,
+201,64.137.96.74,True,0.1,,
+202,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+203,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+204,45.38.107.97,True,0.1,,
+205,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+206,45.38.107.97,True,0.1,,
+207,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+208,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+209,64.137.96.74,True,0.1,,
+210,107.172.163.27,True,0.1,,
+211,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+212,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+213,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+214,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+215,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+216,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+217,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+218,64.137.96.74,True,0.1,,
+219,64.137.96.74,True,0.1,,
+220,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+221,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+222,198.23.239.134,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+223,107.172.163.27,True,0.1,,
+224,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+225,45.38.107.97,True,0.1,,
+226,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+227,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+228,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+229,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+230,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+231,107.172.163.27,True,0.1,,
+232,64.137.96.74,True,0.1,,
+233,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+234,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+235,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+236,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+237,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+238,216.10.27.159,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+239,31.59.20.176,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+240,198.105.121.200,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+241,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+242,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+243,107.172.163.27,True,0.1,,
+244,23.95.150.145,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+245,45.38.107.97,True,0.1,,
+246,64.137.96.74,True,0.1,,
+247,107.172.163.27,True,0.1,,
+248,64.137.96.74,True,0.1,,
+249,194.39.32.164,False,,,"Page.goto: net::ERR_CONNECTION_RESET at https://cd.captchaaiplus.com/recaptcha-v3-2.php
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
+250,142.111.67.146,False,,,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://cd.captchaaiplus.com/recaptcha-v3-2.php"", waiting until ""commit""
+"
