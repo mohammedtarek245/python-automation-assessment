@@ -5,11 +5,10 @@ An automation system for reCAPTCHA v3 solving, built across four progressive tas
 
 ## Table of Contents
 
-- [Task 1 — Stealth reCAPTCHA Solver](#task-1--stealth-recaptcha-solver)
-- [Task 2 — Python API Framework](#task-2--python-api-framework)
-- [Task 3 — CAPTCHA Image Scraper](#task-3--captcha-image-scraper)
-- [Task 4 — Distributed AWS Architecture](#task-4--distributed-aws-architecture)
-- [Architecture Diagrams](#architecture-diagrams)
+- [Task 1 — Stealth reCAPTCHA Solver](task1%28%20Stealth%20script%29)
+- [Task 2 — Python API Framework](task2%28local%20api%29)
+- [Task 3 — CAPTCHA Image Scraper](task%203%20%28scraping%29)
+- [Task 4 — Distributed AWS Architecture](task4%28rabbitmq%29)
 
 
 
@@ -303,8 +302,8 @@ All observability is handled through **CloudWatch** — metrics from ALB, ECS, R
 
 ### System Architecture Overview
 
-![Architecture Diagram](arch.png)
+![Architecture Diagram](task4%28rabbitmq%29/arch.png)
 
 ### Architecture Detail — Part 2
 
-![Architecture Detail Part 2](arch(part2)%20.png)
+![Architecture Detail Part 2](task4%28rabbitmq%29/arch%28part2%29%20.png)
